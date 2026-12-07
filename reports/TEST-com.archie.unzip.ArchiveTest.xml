@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.archie.unzip.ArchiveTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-07T12:56:19" hostname="ip-10-0-141-51" time="0.173">
+  <properties/>
+  <testcase name="zipSlipBlocked" classname="com.archie.unzip.ArchiveTest" time="0.068"/>
+  <testcase name="zipUtf8" classname="com.archie.unzip.ArchiveTest" time="0.005"/>
+  <testcase name="treeBuild" classname="com.archie.unzip.ArchiveTest" time="0.006"/>
+  <testcase name="tarGz" classname="com.archie.unzip.ArchiveTest" time="0.023"/>
+  <testcase name="zipBig5Names" classname="com.archie.unzip.ArchiveTest" time="0.006"/>
+  <testcase name="singleGz" classname="com.archie.unzip.ArchiveTest" time="0.002"/>
+  <testcase name="zipPassword" classname="com.archie.unzip.ArchiveTest" time="0.062"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

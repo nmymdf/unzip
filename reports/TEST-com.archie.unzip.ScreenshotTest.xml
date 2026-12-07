@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.archie.unzip.ScreenshotTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-07T12:56:20" hostname="ip-10-0-141-51" time="7.446">
+  <properties/>
+  <testcase name="browse" classname="com.archie.unzip.ScreenshotTest" time="6.124"/>
+  <testcase name="done" classname="com.archie.unzip.ScreenshotTest" time="0.197"/>
+  <testcase name="home" classname="com.archie.unzip.ScreenshotTest" time="0.284"/>
+  <testcase name="error" classname="com.archie.unzip.ScreenshotTest" time="0.162"/>
+  <testcase name="noPermission" classname="com.archie.unzip.ScreenshotTest" time="0.167"/>
+  <testcase name="password" classname="com.archie.unzip.ScreenshotTest" time="0.356"/>
+  <testcase name="working" classname="com.archie.unzip.ScreenshotTest" time="0.154"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
